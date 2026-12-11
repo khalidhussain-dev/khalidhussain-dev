@@ -36,14 +36,15 @@ const Experience = () => {
             accentColor: '#A8781B',
             isCurrent: true,
             description: [
-                'Deliver production web platforms and mobile apps across venue booking, digital media, retail and personal finance, covering frontend, backend, database, integrations and deployment.',
+                'Deliver production web platforms, a 4-app EPOS software suite and mobile apps across venue management, digital media, retail and personal finance, covering frontend, backend, database, integrations and deployment.',
                 'Co-built Big Break Snooker as one of 2 engineers, owning online booking, dynamic pricing, scheduling, database design, REST APIs and payments through to production.',
+                'Built Big Break EPOS end to end, an offline-first venue suite of 4 connected apps (Electron desktop EPOS, web Admin Portal, NestJS central server and QR ordering portal) synced in real time with Socket.IO, handling per-minute billing, prepaid time, stock, receipt printing and sales reports.',
                 'Delivered the Hypno Switch subscription platform with authentication, payments, media delivery and admin workflows.',
                 'Built Scentello, a premium showcase website for luxury fragrance vending machines in Next.js, Redux and Framer Motion, with SEO-optimised, fast-loading pages that work on every device.',
                 'Built and published Splitly to Google Play, an offline-first expense tracker and bill splitter in React Native and Expo with SQLite, fair splits and settlements across 33+ currencies, PDF reports and AdMob, plus its marketing website.',
                 'Built NoteNova, a native Android notes app in Kotlin with Jetpack Compose, Room, MVVM and Coroutines.',
             ],
-            technologies: ['React.js', 'Next.js', 'NestJS', 'Node.js', 'PostgreSQL', 'Stripe', 'Redux', 'Framer Motion', 'React Native', 'Expo', 'SQLite', 'Kotlin', 'Jetpack Compose'],
+            technologies: ['React.js', 'Next.js', 'NestJS', 'Node.js', 'PostgreSQL', 'Stripe', 'Redux', 'Framer Motion', 'Electron', 'SQLite', 'Prisma ORM', 'Socket.IO', 'React Native', 'Expo', 'Kotlin', 'Jetpack Compose'],
             liveLinks: [
                 { label: 'Big Break Snooker', url: 'https://www.bigbreaksnooker.co.uk/' },
                 { label: 'Hypno Switch', url: 'https://hypnoswitch.app/' },
@@ -55,7 +56,7 @@ const Experience = () => {
             title: 'Full Stack & AI Developer',
             company: 'Contract Work',
             companyType: 'Remote',
-            period: 'Sep 2025 – Present',
+            period: 'Dec 2025 – Present',
             accentColor: '#2E7D4F',
             isCurrent: true,
             description: [
@@ -63,10 +64,9 @@ const Experience = () => {
                 'Co-built Zintari AI, a multi-tenant AI SaaS platform, as one of 2 engineers. Its LLM voice agents answer inbound calls and make outbound ones, then create leads, book appointments and trigger quotes automatically.',
                 'Owned the Zintari AI frontend architecture, a 9-language UI managed through Strapi, authentication, Stripe payments, calendar scheduling and production deployment, and integrated 8+ services including Azure OpenAI, Azure Speech, Azure Communication Services, Stripe Connect, Google Calendar, Outlook and Apple Calendar.',
                 'Published 2 React Native apps to the App Store and Google Play: the Zintari mobile app (AI call activity, leads, scheduling, invoicing and real-time notifications in 9+ languages) and YeboNadi, an encrypted audio evidence recorder with chunked uploads and subscriptions.',
-                'Built Big Break EPOS end to end, an offline-first venue suite of 4 connected apps (Electron desktop EPOS, web Admin Portal, NestJS central server and QR ordering portal) synced in real time with Socket.IO, handling per-minute billing, prepaid time, stock, receipt printing and sales reports.',
                 'Built Drip N Dry end to end, a laundrette collection and delivery booking platform in Next.js with Stripe pay-first checkout and webhooks, an admin operations dashboard, role-based access and Microsoft Graph email, deployed on Railway.',
             ],
-            technologies: ['Azure OpenAI', 'Azure Speech Services', 'Azure Communication Services', 'React.js', 'Next.js', 'NestJS', 'PostgreSQL', 'Redis', 'Prisma ORM', 'Stripe Connect', 'Strapi CMS', 'Electron', 'SQLite', 'Socket.IO', 'React Native', 'Railway'],
+            technologies: ['Azure OpenAI', 'Azure Speech Services', 'Azure Communication Services', 'React.js', 'Next.js', 'NestJS', 'PostgreSQL', 'Redis', 'Prisma ORM', 'Stripe Connect', 'Strapi CMS', 'React Native', 'Railway'],
             liveLinks: [
                 { label: 'Zintari AI', url: 'https://portal.zintariai.com/' },
                 { label: 'Zintari Marketing', url: 'https://www.zintariai.com/' },

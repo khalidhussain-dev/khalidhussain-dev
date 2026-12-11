@@ -223,8 +223,10 @@ const Hero = () => {
                                 src={Khalid}
                                 alt="Khalid Hussain, AI Engineer and Full Stack Developer"
                                 fetchPriority="high"
-                                className="w-64 h-64 md:w-80 md:h-80 rounded-full object-contain relative z-10 group-hover:scale-105 transition-all duration-500"
+                                className="w-64 h-64 md:w-80 md:h-80 rounded-full object-cover relative z-10 group-hover:scale-105 transition-all duration-500"
                                 style={{
+                                    objectPosition: '54% 22%',
+                                    backgroundColor: '#EAE1CA',
                                     border: '4px solid #A8781B',
                                     boxShadow: '0 12px 40px rgba(168, 120, 27, 0.25), 0 0 0 8px rgba(168, 120, 27, 0.08)'
                                 }}
