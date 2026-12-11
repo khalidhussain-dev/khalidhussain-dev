@@ -1,0 +1,30 @@
+# Khalid Hussain
+
+> AI Engineer, AI automation expert and Full Stack Developer based in Lahore, Pakistan, working remotely worldwide. Core expertise in machine learning and deep learning, delivered through LLM agents, AI voice assistants, n8n and Make.com automations, and full stack products. Available for contract work, project-based builds and retainers.
+
+## Profile
+- Current role: Full Stack Developer at HyperLogic (remote), Nov 2025 to present
+- Education: B.S. Computer Science, Sukkur IBA University, Sep 2022 to May 2026, GPA 3.38 / 4.0
+- Location: Lahore, Pakistan (remote, any time zone)
+- Availability: contract, project-based, monthly retainer, open to full-time remote
+
+## Services
+- AI automation and workflows: n8n, Make.com, Zapier, webhooks and API integrations
+- AI agents and voice assistants: Azure OpenAI, LangChain, LangGraph, RAG, Azure Speech
+- Claude Code automation: custom skills, subagents and hooks, MCP connections, automated code review and CI tasks
+- Machine learning and deep learning: NLP, sentiment analysis, recommendations, computer vision (PyTorch, scikit-learn, Hugging Face Transformers, OpenCV)
+- AI SaaS and full stack web apps: React, Next.js, NestJS, PostgreSQL, Redis, Stripe
+- Software systems and mobile apps: offline-first Electron desktop apps with real-time sync, React Native, Expo and native Kotlin
+
+## Selected projects
+- [Zintari AI](https://portal.zintariai.com/): multi-tenant SaaS where LLM voice agents handle calls, capture leads and book appointments
+- Big Break EPOS: offline-first point-of-sale suite with a Windows desktop app, admin portal, cloud server and QR ordering portal
+- [Drip N Dry](https://www.dripndry.co.uk/): laundrette collection and delivery booking platform with Stripe payments
+- [CareerTrust](https://career-trust-frontend.vercel.app/): AI hiring platform with transformer resume parsing, sentiment analysis and face recognition
+- [Splitly](https://play.google.com/store/apps/details?id=com.splitly.expense): offline expense tracker app on Google Play
+- [Big Break Snooker](https://www.bigbreaksnooker.co.uk/): online table booking system
+
+## Links
+- [Portfolio](https://khalidhussain-dev.github.io/khalidhussain-dev/)
+- [GitHub](https://github.com/khalidhussain-dev)
+- [LinkedIn](https://www.linkedin.com/in/khalid-developer)

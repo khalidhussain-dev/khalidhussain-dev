@@ -1,4 +1,4 @@
-import { Code2, Brain, Rocket } from 'lucide-react';
+import { Code2, Brain, Workflow } from 'lucide-react';
 import { useEffect, useRef } from 'react';
 
 const About = () => {
@@ -28,25 +28,25 @@ const About = () => {
 
     const cards = [
         {
-            Icon: Code2,
-            title: 'Full Stack Development',
-            desc: 'Experienced building enterprise-grade SaaS platforms, booking systems, and marketing websites using React, Next.js, Node.js, Nest.js, PostgreSQL, and cloud infrastructure on Microsoft Azure.',
-            accentColor: '#A8781B',
-            bgTint: 'rgba(168, 120, 27, 0.06)',
-            borderColor: 'rgba(168, 120, 27, 0.25)'
-        },
-        {
             Icon: Brain,
-            title: 'AI & Machine Learning',
-            desc: 'Specialized in implementing AI-powered voice agents, conversational AI using Azure OpenAI, NLP with HuggingFace Transformers, computer vision with OpenCV, and aspect-based sentiment analysis.',
+            title: 'Machine Learning & Deep Learning',
+            desc: 'My core expertise. Transformer models for NLP, sentiment analysis and recommendations, computer vision for face recognition, and the data work behind them in Python with PyTorch, scikit-learn, Pandas and NumPy.',
             accentColor: '#C43C2C',
             bgTint: 'rgba(196, 60, 44, 0.06)',
             borderColor: 'rgba(196, 60, 44, 0.25)'
         },
         {
-            Icon: Rocket,
-            title: 'Mobile & Innovation',
-            desc: 'Building cross-platform apps with React Native and native Android using Kotlin & Jetpack Compose. Passionate about scalable architectures, multi-tenant SaaS, and shipping production-ready products.',
+            Icon: Workflow,
+            title: 'AI Agents & Automation',
+            desc: 'LLM voice agents on Azure OpenAI that answer calls and book appointments, agent workflows with LangChain and LangGraph, n8n and Make.com automations, and Claude Code set up to automate engineering work.',
+            accentColor: '#A8781B',
+            bgTint: 'rgba(168, 120, 27, 0.06)',
+            borderColor: 'rgba(168, 120, 27, 0.25)'
+        },
+        {
+            Icon: Code2,
+            title: 'Full Stack & Software Systems',
+            desc: 'Multi-tenant SaaS, booking platforms, offline-first desktop suites and mobile apps built with React, Next.js, NestJS, PostgreSQL, Electron and React Native, then deployed on Azure and Railway.',
             accentColor: '#2F6FA8',
             bgTint: 'rgba(47, 111, 168, 0.06)',
             borderColor: 'rgba(47, 111, 168, 0.25)'
@@ -85,8 +85,9 @@ const About = () => {
                         About Me
                     </h2>
                     <p className="mt-6 max-w-2xl mx-auto text-lg leading-relaxed" style={{ color: '#4E4635' }}>
-                        A passionate full stack developer with hands-on experience building complex AI-powered SaaS platforms,
-                        real-time booking systems, and mobile applications — deployed to real users and businesses.
+                        I'm an AI engineer and AI automation specialist with a B.S. in Computer Science from Sukkur IBA University.
+                        Machine learning and deep learning are my core. Full stack engineering is how I get those models out of a
+                        notebook and into products that businesses actually use every day.
                     </p>
                 </div>
 

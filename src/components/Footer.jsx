@@ -22,7 +22,7 @@ const Footer = () => {
         { icon: Linkedin, url: 'https://www.linkedin.com/in/khalid-developer', label: 'LinkedIn' },
         { icon: Mail, url: 'mailto:khalidhussainchandio9@gmail.com', label: 'Email' },
         {
-            // WhatsApp — custom SVG
+            // WhatsApp: custom SVG
             icon: null,
             whatsapp: true,
             url: 'https://wa.me/923150344416',
@@ -30,12 +30,14 @@ const Footer = () => {
         },
     ];
 
-    const quickLinks = ['About', 'Skills', 'Projects', 'Experience', 'Education', 'Contact'];
+    const quickLinks = ['About', 'Services', 'Skills', 'Projects', 'Experience', 'FAQ', 'Contact'];
 
     const featuredProjects = [
         { name: 'Zintari AI Platform', url: 'https://portal.zintariai.com/' },
-        { name: 'Scentello', url: 'https://scentello.co.uk/' },
+        { name: 'Drip N Dry', url: 'https://www.dripndry.co.uk/' },
+        { name: 'Splitly App', url: 'https://play.google.com/store/apps/details?id=com.splitly.expense' },
         { name: 'Big Break Snooker', url: 'https://www.bigbreaksnooker.co.uk/' },
+        { name: 'Scentello', url: 'https://scentello.co.uk/' },
         { name: 'YeboNadi App', url: 'https://apps.apple.com/pk/app/yebonadi/id6760420574' },
     ];
 
@@ -70,13 +72,13 @@ const Footer = () => {
                                 Khalid Hussain
                             </h3>
                             <p className="text-xs font-semibold uppercase tracking-widest" style={{ color: '#8A7E63', letterSpacing: '0.18em' }}>
-                                Full Stack Developer & AI Specialist
+                                AI Engineer & Automation Expert
                             </p>
                         </div>
                         <div className="h-px w-16" style={{ background: 'linear-gradient(to right, #A8781B, #D6BC6E)' }} />
                         <p className="text-sm leading-relaxed" style={{ color: '#8A7E63' }}>
-                            Building scalable SaaS platforms, AI-powered applications, and mobile experiences.
-                            Based in Lahore, Pakistan — available for remote projects worldwide.
+                            Machine learning, AI agents and automation, built into full stack products that run in production.
+                            Based in Lahore, Pakistan. Available for contract and project work worldwide.
                         </p>
 
                         {/* Social links */}

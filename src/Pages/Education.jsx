@@ -27,16 +27,16 @@ const Education = () => {
     }, []);
 
     const highlights = [
-        'Full Stack Web Development — React, Next.js, Node.js, NestJS',
-        'Artificial Intelligence & Machine Learning — NLP, Computer Vision, Deep Learning',
-        'Database Systems — PostgreSQL, MongoDB, MySQL',
-        'Software Engineering & System Design',
-        'Final Year Project: CareerTrust — AI-Powered Employment Verification Platform (GPA distinction)',
-        'Mobile Application Development — Android (Kotlin) & Cross-Platform (React Native)',
+        'Machine Learning & Deep Learning: NLP, computer vision and neural networks',
+        'Final Year Project: CareerTrust, an AI-powered hiring and verification platform',
+        'Probability, Statistics and Data Modelling',
+        'Database Systems: PostgreSQL, MongoDB and MySQL',
+        'Software Engineering, System Design and Agile delivery',
+        'Full Stack Web and Mobile Development',
     ];
 
     const achievements = [
-        { label: 'GPA', value: '3.44 / 4.0', color: '#A8781B' },
+        { label: 'GPA', value: '3.38 / 4.0', color: '#A8781B' },
         { label: 'Degree', value: 'B.S. Computer Science', color: '#2F6FA8' },
         { label: 'Duration', value: '4 Years', color: '#2E7D4F' },
         { label: 'Status', value: 'Graduated 2026', color: '#2E7D4F' },
@@ -127,7 +127,7 @@ const Education = () => {
                                         style={{ borderColor: '#D9CFB6', color: '#4E4635', backgroundColor: '#EAE1CA' }}
                                     >
                                         <Calendar size={13} />
-                                        Sep 2022 – Jun 2026
+                                        Sep 2022 – May 2026
                                     </div>
                                     <div
                                         className="flex items-center gap-2 px-3 py-1.5 rounded-full border text-xs font-semibold"

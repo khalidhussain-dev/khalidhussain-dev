@@ -1,4 +1,5 @@
-import { ExternalLink, Github, Monitor, Smartphone } from 'lucide-react';
+import { AppWindow, ExternalLink, Github, Monitor, Smartphone } from 'lucide-react';
+import EposSuite from '../components/EposSuite';
 import { useEffect, useRef, useState } from 'react';
 
 // ── Website project image imports ──────────────────────────────────────────
@@ -35,6 +36,15 @@ import visitor3 from '../assets/visitor/visitor2.png';
 import mcq1 from '../assets/mcq/mcq.png';
 import mcq2 from '../assets/mcq/mcq1.png';
 
+import dripNDry1 from '../assets/drip_n_dry/dripndry_homepage.png';
+import dripNDry2 from '../assets/drip_n_dry/dripndry_services_page.png';
+import dripNDry3 from '../assets/drip_n_dry/dripndry_collectioon_delivery_page.png';
+import dripNDry4 from '../assets/drip_n_dry/dripndry_wash_service_page.png';
+
+import splitlySite1 from '../assets/splitly_site/splilty_site1.png';
+import splitlySite2 from '../assets/splitly_site/splitly_site2.png';
+import splitlySite3 from '../assets/splitly_site/splitly_site3.png';
+
 // ── App project image imports ──────────────────────────────────────────────
 import zintariApp1 from '../assets/zintari_app/login_screen.png';
 import zintariApp2 from '../assets/zintari_app/dashboard_en.png';
@@ -48,14 +58,33 @@ import notenovaApp1 from '../assets/notenova_app/Dashboard Screen - NoteNova.png
 import notenovaApp2 from '../assets/notenova_app/All Notes Screen - NoteNova.png';
 import notenovaApp3 from '../assets/notenova_app/notenova_fullview.webp';
 
+import splitlyApp1 from '../assets/splitly_app/splitly_app1.png';
+import splitlyApp2 from '../assets/splitly_app/splitly_app2.png';
+import splitlyApp3 from '../assets/splitly_app/splitly_app3.png';
+
 // ─────────────────────────────────────────────────────────────────────────────
 
 const projects = [
+    // ── SOFTWARE SYSTEMS ──
+    // Big Break EPOS is the featured suite, rendered by <EposSuite /> above the grid.
+    { category: 'software', featured: true, title: 'Big Break EPOS Full Suite' },
+    {
+        category: 'software',
+        title: 'Visitor Management System',
+        description: 'Desktop-based visitor tracking solution for organisations. Tracks visitor and employee entries across offices and secured facilities, retaining records locally for up to six months with a secure UI.',
+        tech: ['Electron.js', 'React.js', 'Node.js', 'SQLite'],
+        live: null,
+        github: null,
+        images: [visitor1, visitor2, visitor3],
+        isLong: false,
+        date: 'Feb 2025 – Mar 2025'
+    },
+
     // ── WEBSITES ──
     {
         category: 'website',
-        title: 'Zintari — AI SaaS Platform',
-        description: 'Scalable multi-tenant SaaS platform with AI-powered voice agents for inbound/outbound calling, appointment scheduling, quote/invoice automation, and team management. Fully multilingual with Strapi CMS.',
+        title: 'Zintari AI SaaS Platform',
+        description: 'Multi-tenant AI SaaS where LLM voice agents answer and make business calls, capture leads, book appointments from live calendar availability and trigger quotes and invoices. Built on Azure OpenAI, Azure Speech and Azure Communication Services, multilingual in 9 languages.',
         tech: ['React.js', 'Nest.js', 'Node.js', 'Azure OpenAI', 'Azure Communication Services', 'PostgreSQL', 'Redis', 'Stripe', 'Microsoft Azure'],
         live: 'https://portal.zintariai.com/',
         github: null,
@@ -65,8 +94,8 @@ const projects = [
     },
     {
         category: 'website',
-        title: 'Zintari — Marketing Website',
-        description: 'Official multilingual marketing website for the Zintari AI SaaS platform — product feature pages, pricing, contact & lead capture, and Login/Sign-up CTA integration with the SaaS platform.',
+        title: 'Zintari Marketing Website',
+        description: 'Official multilingual marketing website for the Zintari AI SaaS platform, with product feature pages, pricing, lead capture and login and sign-up links into the platform.',
         tech: ['Next.js', 'Redux', 'Strapi CMS', 'Tailwind CSS', 'REST APIs', 'On-Page SEO'],
         live: 'https://www.zintariai.com/',
         github: null,
@@ -76,7 +105,18 @@ const projects = [
     },
     {
         category: 'website',
-        title: 'Scentello — Premium Showcase',
+        title: 'Drip N Dry Laundrette Booking',
+        description: 'Full-stack collection & delivery booking platform for a Keighley laundrette. Multi-step booking with time slots, Stripe embedded checkout with webhook fulfilment, guest checkout, branded emails via Microsoft Graph, and an admin panel for bookings, daily schedules, customers and settings.',
+        tech: ['Next.js', 'React', 'TypeScript', 'PostgreSQL', 'Prisma ORM', 'Stripe', 'NextAuth.js', 'Microsoft Graph', 'Tailwind CSS', 'Docker', 'Railway'],
+        live: 'https://www.dripndry.co.uk/',
+        github: null,
+        images: [dripNDry1, dripNDry2, dripNDry3, dripNDry4],
+        isLong: true,
+        date: 'Aug 2026 – Oct 2026'
+    },
+    {
+        category: 'website',
+        title: 'Scentello Showcase Website',
         description: 'Premium marketing website for luxury fragrance vending machines. Modern design with product showcase pages, business opportunity sections, and installation information. SEO-optimised.',
         tech: ['Next.js', 'Redux', 'Framer Motion', 'Tailwind CSS', 'On-Page SEO'],
         live: 'https://scentello.co.uk/',
@@ -87,7 +127,18 @@ const projects = [
     },
     {
         category: 'website',
-        title: 'Big Break Snooker — Booking System',
+        title: 'Splitly Marketing Website',
+        description: 'Official marketing site for the Splitly expense tracker app, with features, use cases, a real screenshot gallery, FAQ, and the Privacy Policy and Terms pages used by Google Play. Statically exported and SEO-ready on GitHub Pages.',
+        tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Static Export', 'GitHub Pages', 'On-Page SEO'],
+        live: 'https://khalidhussain-dev.github.io/splitly/',
+        github: null,
+        images: [splitlySite1, splitlySite2, splitlySite3],
+        isLong: true,
+        date: 'Sep 2026 – Nov 2026'
+    },
+    {
+        category: 'website',
+        title: 'Big Break Snooker Booking',
         description: 'Online booking and management platform for snooker clubs. Customers can reserve tables/rooms online; admins have full control over schedules, dynamic pricing, and customer management.',
         tech: ['React.js', 'Redux', 'Node.js', 'Express.js', 'PostgreSQL', 'Tailwind CSS'],
         live: 'https://www.bigbreaksnooker.co.uk/',
@@ -98,10 +149,10 @@ const projects = [
     },
     {
         category: 'website',
-        title: 'CareerTrust — AI Employment Platform',
-        description: 'FYP: AI-powered employment ecosystem with a Digital Employment Passport, dual verification, AI resume parsing, job recommendations, employer reputation scoring, and face recognition identity verification.',
+        title: 'CareerTrust AI Hiring Platform',
+        description: 'Final year project: an AI hiring platform with a verified Digital Employment Passport. Transformer-based resume parsing and job recommendations, DistilBERT aspect-based sentiment for employer reputation, and InsightFace face recognition for identity checks.',
         tech: ['Next.js', 'TypeScript', 'Node.js', 'Prisma ORM', 'PostgreSQL', 'MongoDB', 'Python FastAPI', 'DistilBERT', 'OpenCV', 'Clerk Auth'],
-        live: null,
+        live: 'https://career-trust-frontend.vercel.app/',
         github: null,
         images: [careerTrust1, careerTrust2, careerTrust3],
         isLong: true,
@@ -109,7 +160,7 @@ const projects = [
     },
     {
         category: 'website',
-        title: 'FoodSecure — Donation Platform',
+        title: 'FoodSecure Donation Platform',
         description: 'Secure food donation platform connecting donors with individuals in need. Features JWT authentication, donation/request management, automated email notifications, and scheduled background jobs.',
         tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'Nodemailer', 'Cron Jobs', 'Tailwind CSS'],
         live: null,
@@ -120,10 +171,10 @@ const projects = [
     },
     {
         category: 'website',
-        title: 'HypnoSwitch — Music Platform',
+        title: 'HypnoSwitch Music Platform',
         description: 'Advanced music streaming and digital marketplace with subscription access, personalised audio track creation, user library management, voucher/discount management, and a full admin dashboard.',
         tech: ['React.js', 'Redux', 'Node.js', 'Express.js', 'Redis', 'PostgreSQL', 'Tailwind CSS'],
-        live: null,
+        live: 'https://hypnoswitch.app/',
         github: null,
         images: [hypnoSwitch1, hypnoSwitch2],
         isLong: false,
@@ -131,18 +182,7 @@ const projects = [
     },
     {
         category: 'website',
-        title: 'Visitor Management System',
-        description: 'Desktop-based visitor tracking solution for organisations. Tracks visitor and employee entries across offices and secured facilities, retaining records locally for up to six months with a secure UI.',
-        tech: ['Electron.js', 'React.js', 'Node.js', 'SQLite'],
-        live: null,
-        github: null,
-        images: [visitor1, visitor2, visitor3],
-        isLong: false,
-        date: 'Feb 2025 – Mar 2025'
-    },
-    {
-        category: 'website',
-        title: 'QuizWhiz — Quiz Platform',
+        title: 'QuizWhiz Quiz Platform',
         description: 'Comprehensive online quiz platform to help students improve through interactive assessments. Features user registration, interactive quizzes, performance tracking, and a responsive UI.',
         tech: ['HTML', 'CSS', 'JavaScript', 'jQuery', 'PHP', 'MySQL'],
         live: null,
@@ -169,7 +209,21 @@ const projects = [
     },
     {
         category: 'app',
-        title: 'YeboNadi — Secure Evidence Recorder',
+        title: 'Splitly Expense Tracker',
+        description: 'Offline-first expense tracker and bill splitter for personal spending and shared groups, live on Google Play. No login and no cloud: data stays on the device in SQLite, with fair splits, settlements, month timeline, 33+ currencies, and PDF report export.',
+        tech: ['React Native', 'Expo', 'TypeScript', 'Expo Router', 'SQLite', 'Reanimated', 'pdf-lib', 'AdMob', 'Jest'],
+        live: null,
+        github: null,
+        appStore: null,
+        playStore: 'https://play.google.com/store/apps/details?id=com.splitly.expense',
+        images: [splitlyApp1, splitlyApp2, splitlyApp3],
+        isLong: false,
+        isMobile: false,
+        date: 'Aug 2026 – Nov 2026'
+    },
+    {
+        category: 'app',
+        title: 'YeboNadi Evidence Recorder',
         description: 'Highly secure mobile app creating legally admissible audio evidence. Records continuously, encrypts with user-provided keys using chunk-based upload, and releases recordings only through authorised legal processes.',
         tech: ['React Native', 'Redux', 'Node.js', 'Express.js', 'PostgreSQL', 'End-to-End Encryption'],
         live: null,
@@ -183,7 +237,7 @@ const projects = [
     },
     {
         category: 'app',
-        title: 'NoteNova — Local-First Notes App',
+        title: 'NoteNova Notes App',
         description: 'Secure native Android notes app with local-first storage. SHA-256 password hashing, Material 3 design, full CRUD, pin/favorite/colour categories, auto-save with debouncing, sorting, filtering, and a per-user 20-note quota.',
         tech: ['Kotlin', 'Jetpack Compose', 'Room Database', 'KSP', 'Kotlin Coroutines & Flow', 'DataStore', 'Material 3'],
         live: null,
@@ -194,6 +248,12 @@ const projects = [
         date: 'Apr 2026 – Jun 2026'
     },
 ];
+
+const categoryBadge = {
+    software: { label: '🖥️ Software', bg: 'rgba(46,125,79,0.12)', color: '#2E6B45', border: 'rgba(46,125,79,0.3)' },
+    website: { label: '🌐 Web', bg: 'rgba(168,120,27,0.12)', color: '#7A560F', border: 'rgba(168,120,27,0.3)' },
+    app: { label: '📱 App', bg: 'rgba(47,111,168,0.12)', color: '#1A4F80', border: 'rgba(47,111,168,0.3)' },
+};
 
 // ─── Image Slideshow with auto-rotate ───────────────────────────────────────
 const ProjectImageSlideshow = ({ images, isLong, isMobile, title }) => {
@@ -215,6 +275,7 @@ const ProjectImageSlideshow = ({ images, isLong, isMobile, title }) => {
                         key={i}
                         src={src}
                         alt={`${title} screenshot ${i + 1}`}
+                        loading="lazy"
                         style={{
                             opacity: i === currentIdx || images.length <= 2 ? 1 : 0.4,
                             transform: i === currentIdx ? 'scale(1.03) translateY(-4px)' : 'scale(1)',
@@ -233,6 +294,7 @@ const ProjectImageSlideshow = ({ images, isLong, isMobile, title }) => {
                     key={i}
                     src={src}
                     alt={`${title} screenshot ${i + 1}`}
+                    loading="lazy"
                     style={{
                         display: i === currentIdx ? 'block' : 'none',
                         width: '100%',
@@ -303,8 +365,9 @@ const Projects = () => {
 
     const tabs = [
         { id: 'all', label: 'All Projects', count: projects.length },
+        { id: 'software', label: 'Software Systems', count: projects.filter(p => p.category === 'software').length, Icon: AppWindow },
         { id: 'website', label: 'Websites', count: projects.filter(p => p.category === 'website').length, Icon: Monitor },
-        { id: 'app', label: 'Apps', count: projects.filter(p => p.category === 'app').length, Icon: Smartphone },
+        { id: 'app', label: 'Mobile Apps', count: projects.filter(p => p.category === 'app').length, Icon: Smartphone },
     ];
 
     return (
@@ -339,7 +402,7 @@ const Projects = () => {
                         Projects
                     </h2>
                     <p className="mt-6 max-w-2xl mx-auto animate-blur-in stagger-2" style={{ color: '#4E4635' }}>
-                        Real-world applications shipped to production — SaaS platforms, AI tools, booking systems, and mobile apps.
+                        AI products, software suites, booking platforms and mobile apps that I built end to end and shipped to production.
                     </p>
                 </div>
 
@@ -368,10 +431,12 @@ const Projects = () => {
 
                 {/* Projects Grid */}
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
-                    {filtered.map((project, index) => (
+                    {filtered.map((project, index) => project.featured ? (
+                        <EposSuite key={project.title} />
+                    ) : (
                         <div
                             key={`${project.title}-${index}`}
-                            className="scroll-trigger scroll-scale-in rounded-xl border overflow-hidden transition-all duration-500 card-hover group card-brass-rule"
+                            className="scroll-trigger scroll-scale-in rounded-xl border overflow-hidden transition-all duration-500 card-hover group"
                             style={{
                                 backgroundColor: '#FCF8EC',
                                 borderColor: '#D9CFB6',
@@ -407,12 +472,12 @@ const Projects = () => {
                                     <span
                                         className="flex-shrink-0 text-xs font-semibold px-2 py-0.5 rounded uppercase tracking-wide"
                                         style={{
-                                            backgroundColor: project.category === 'app' ? 'rgba(47,111,168,0.12)' : 'rgba(168,120,27,0.12)',
-                                            color: project.category === 'app' ? '#1A4F80' : '#7A560F',
-                                            border: `1px solid ${project.category === 'app' ? 'rgba(47,111,168,0.3)' : 'rgba(168,120,27,0.3)'}`
+                                            backgroundColor: categoryBadge[project.category].bg,
+                                            color: categoryBadge[project.category].color,
+                                            border: `1px solid ${categoryBadge[project.category].border}`
                                         }}
                                     >
-                                        {project.category === 'app' ? '📱 App' : '🌐 Web'}
+                                        {categoryBadge[project.category].label}
                                     </span>
                                 </div>
 

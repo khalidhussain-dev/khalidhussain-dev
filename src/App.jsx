@@ -7,6 +7,8 @@ import Projects from './Pages/Projects'
 import Experience from './Pages/Experience'
 import Education from './Pages/Education'
 import Contact from './Pages/Contact'
+import Services from './Pages/Services'
+import Faq from './Pages/Faq'
 
 function App() {
   return (
@@ -15,10 +17,12 @@ function App() {
       <main>
         <Hero />
         <About />
+        <Services />
         <Skills />
         <Projects />
         <Experience />
         <Education />
+        <Faq />
         <Contact />
       </main>
       <Footer />

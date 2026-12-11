@@ -1,3 +1,4 @@
+import { BrainCircuit, Cloud, Database, LayoutTemplate, Server, Smartphone, Terminal, Workflow } from 'lucide-react';
 import { useEffect, useRef } from 'react';
 
 const Skills = () => {
@@ -27,7 +28,30 @@ const Skills = () => {
 
     const skillCategories = [
         {
-            title: "Frontend & Full Stack",
+            title: "Machine Learning & Deep Learning",
+            Icon: BrainCircuit,
+            skills: ["Python", "PyTorch", "TensorFlow / Keras", "scikit-learn", "Hugging Face Transformers", "DistilBERT", "NLP", "Sentiment Analysis", "Computer Vision", "OpenCV", "InsightFace", "Pandas", "NumPy", "Jupyter"],
+            accent: '#2E7D4F',
+            bgTint: 'rgba(46, 125, 79, 0.06)',
+            border: 'rgba(46, 125, 79, 0.22)',
+            tagBg: 'rgba(46, 125, 79, 0.1)',
+            tagColor: '#1A5C35',
+            tagBorder: 'rgba(46, 125, 79, 0.3)'
+        },
+        {
+            title: "AI Agents & Automation",
+            Icon: Workflow,
+            skills: ["Claude Code Automation", "n8n", "Make.com", "Zapier", "LangChain", "LangGraph", "Azure OpenAI", "OpenAI API", "RAG Pipelines", "Prompt Engineering", "AI Voice Agents", "Azure Speech (STT / TTS)", "Webhooks & APIs"],
+            accent: '#C43C2C',
+            bgTint: 'rgba(196, 60, 44, 0.06)',
+            border: 'rgba(196, 60, 44, 0.22)',
+            tagBg: 'rgba(196, 60, 44, 0.1)',
+            tagColor: '#A02010',
+            tagBorder: 'rgba(196, 60, 44, 0.3)'
+        },
+        {
+            title: "Frontend",
+            Icon: LayoutTemplate,
             skills: ["React.js", "Next.js", "TypeScript", "JavaScript", "Redux", "Tailwind CSS", "Framer Motion", "HTML5 / CSS3"],
             accent: '#A8781B',
             bgTint: 'rgba(168, 120, 27, 0.06)',
@@ -38,37 +62,8 @@ const Skills = () => {
         },
         {
             title: "Backend & APIs",
-            skills: ["Node.js", "NestJS", "Express.js", "Python", "FastAPI", "REST APIs", "Redis", "JWT / Auth"],
-            accent: '#C43C2C',
-            bgTint: 'rgba(196, 60, 44, 0.06)',
-            border: 'rgba(196, 60, 44, 0.22)',
-            tagBg: 'rgba(196, 60, 44, 0.1)',
-            tagColor: '#A02010',
-            tagBorder: 'rgba(196, 60, 44, 0.3)'
-        },
-        {
-            title: "Mobile",
-            skills: ["React Native", "Kotlin", "Jetpack Compose", "Android", "iOS", "Room Database", "DataStore", "Material 3"],
-            accent: '#2F6FA8',
-            bgTint: 'rgba(47, 111, 168, 0.06)',
-            border: 'rgba(47, 111, 168, 0.22)',
-            tagBg: 'rgba(47, 111, 168, 0.1)',
-            tagColor: '#1A4F80',
-            tagBorder: 'rgba(47, 111, 168, 0.3)'
-        },
-        {
-            title: "AI & Machine Learning",
-            skills: ["Azure OpenAI", "HuggingFace Transformers", "DistilBERT", "OpenCV", "InsightFace", "Face Recognition", "NLP", "Sentiment Analysis", "Python FastAPI"],
-            accent: '#2E7D4F',
-            bgTint: 'rgba(46, 125, 79, 0.06)',
-            border: 'rgba(46, 125, 79, 0.22)',
-            tagBg: 'rgba(46, 125, 79, 0.1)',
-            tagColor: '#1A5C35',
-            tagBorder: 'rgba(46, 125, 79, 0.3)'
-        },
-        {
-            title: "Database & Storage",
-            skills: ["PostgreSQL", "MongoDB", "MySQL", "SQLite", "Redis", "Prisma ORM", "Cloudinary", "Strapi CMS"],
+            Icon: Server,
+            skills: ["Node.js", "NestJS", "Express.js", "FastAPI", "REST APIs", "Socket.IO", "Prisma ORM", "JWT / Auth"],
             accent: '#9A6A1B',
             bgTint: 'rgba(154, 106, 27, 0.06)',
             border: 'rgba(154, 106, 27, 0.22)',
@@ -77,25 +72,49 @@ const Skills = () => {
             tagBorder: 'rgba(154, 106, 27, 0.3)'
         },
         {
-            title: "Cloud & Integrations",
-            skills: ["Microsoft Azure", "Azure Communication Services", "Azure Speech Services", "Stripe Connect", "Google Calendar API", "Microsoft Outlook API", "Clerk Auth", "Nodemailer"],
-            accent: '#A9B8C8',
-            bgTint: 'rgba(169, 184, 200, 0.12)',
-            border: 'rgba(169, 184, 200, 0.4)',
+            title: "Databases",
+            Icon: Database,
+            skills: ["PostgreSQL", "MongoDB", "MySQL", "SQLite", "Redis", "Strapi CMS", "Cloudinary"],
+            accent: '#2F6FA8',
+            bgTint: 'rgba(47, 111, 168, 0.06)',
+            border: 'rgba(47, 111, 168, 0.22)',
             tagBg: 'rgba(47, 111, 168, 0.1)',
             tagColor: '#1A4F80',
-            tagBorder: 'rgba(47, 111, 168, 0.25)'
+            tagBorder: 'rgba(47, 111, 168, 0.3)'
+        },
+        {
+            title: "Cloud & Integrations",
+            Icon: Cloud,
+            skills: ["Microsoft Azure", "Azure Communication Services", "Railway", "Vercel", "Docker", "Stripe Connect", "Microsoft Graph", "Google / Outlook Calendar"],
+            accent: '#5E7A92',
+            bgTint: 'rgba(94, 122, 146, 0.06)',
+            border: 'rgba(94, 122, 146, 0.22)',
+            tagBg: 'rgba(94, 122, 146, 0.1)',
+            tagColor: '#3B556B',
+            tagBorder: 'rgba(94, 122, 146, 0.3)'
+        },
+        {
+            title: "Mobile & Desktop",
+            Icon: Smartphone,
+            skills: ["React Native", "Expo", "Kotlin", "Jetpack Compose", "Electron", "Android", "iOS", "Material 3"],
+            accent: '#2F6FA8',
+            bgTint: 'rgba(47, 111, 168, 0.06)',
+            border: 'rgba(47, 111, 168, 0.22)',
+            tagBg: 'rgba(47, 111, 168, 0.1)',
+            tagColor: '#1A4F80',
+            tagBorder: 'rgba(47, 111, 168, 0.3)'
         },
         {
             title: "AI Dev Tools",
-            skills: ["Claude Code", "Cursor", "Emergent", "VS Code", "GitHub Copilot", "Git / GitHub", "Electron.js", "Agile / Scrum"],
+            Icon: Terminal,
+            skills: ["Claude Code", "Claude Skills & Subagents", "MCP Servers", "Cursor", "GitHub Copilot", "Emergent", "Git / GitHub", "Vitest / Jest", "Agile / Scrum"],
             accent: '#7A560F',
             bgTint: 'rgba(122, 86, 15, 0.06)',
             border: 'rgba(122, 86, 15, 0.22)',
             tagBg: 'rgba(122, 86, 15, 0.1)',
             tagColor: '#5A3C05',
             tagBorder: 'rgba(122, 86, 15, 0.3)'
-        }
+        },
     ];
 
     return (
@@ -136,11 +155,11 @@ const Skills = () => {
                         Skills & Technologies
                     </h2>
                     <p className="mt-6 max-w-2xl mx-auto animate-blur-in stagger-2" style={{ color: '#4E4635' }}>
-                        A comprehensive toolkit built through real-world projects — from enterprise SaaS to AI-powered mobile apps
+                        Machine learning at the core, with the automation, full stack and cloud tools I use to ship it to production
                     </p>
                 </div>
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 max-w-7xl mx-auto">
                     {skillCategories.map((category, index) => (
                         <div
                             key={index}
@@ -159,12 +178,14 @@ const Skills = () => {
                                 e.currentTarget.style.boxShadow = '0 2px 12px rgba(168, 120, 27, 0.06)';
                             }}
                         >
-                            {/* Category header with brass accent dot */}
+                            {/* Category header with icon */}
                             <div className="flex items-center gap-3 mb-5">
                                 <div
-                                    className="w-3 h-3 rounded-full flex-shrink-0"
-                                    style={{ backgroundColor: category.accent }}
-                                />
+                                    className="w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0 transition-transform duration-500 group-hover:scale-110 group-hover:-rotate-6"
+                                    style={{ backgroundColor: category.tagBg, border: `1px solid ${category.tagBorder}` }}
+                                >
+                                    <category.Icon size={20} style={{ color: category.accent }} />
+                                </div>
                                 <h3
                                     className="text-base font-bold uppercase tracking-widest"
                                     style={{ color: category.accent, letterSpacing: '0.1em' }}

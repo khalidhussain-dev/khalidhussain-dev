@@ -32,6 +32,11 @@ const Contact = () => {
 
         setSending(true);
 
+        // The email template shows {{time}}, so send when the message was submitted
+        if (formRef.current?.elements.time) {
+            formRef.current.elements.time.value = new Date().toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
+        }
+
         emailjs
             .sendForm(
                 serviceId,
@@ -169,7 +174,7 @@ const Contact = () => {
                         Get In Touch
                     </h2>
                     <p className="mt-6 max-w-2xl mx-auto animate-blur-in stagger-2" style={{ color: '#4E4635' }}>
-                        Have a project in mind or want to collaborate? I'd love to hear from you!
+                        Need an AI engineer for a contract, a fixed-scope project or an automation? Tell me what you're working on.
                     </p>
                 </div>
 
@@ -184,7 +189,7 @@ const Contact = () => {
                                 Let's Connect
                             </h3>
                             <p className="leading-relaxed text-sm" style={{ color: '#4E4635' }}>
-                                I'm always open to discussing new projects, collaboration opportunities, or just having a great conversation about technology and building things.
+                                I take on contract work, project-based builds and part-time retainers, and I'm open to full-time remote roles. Send a short brief with your goal and timeline, and I'll reply within one to two working days.
                             </p>
                         </div>
 
@@ -248,7 +253,7 @@ const Contact = () => {
                                 style={{ backgroundColor: '#2E7D4F' }}
                             />
                             <span className="text-sm font-medium" style={{ color: '#2E7D4F' }}>
-                                Available for new projects and contract work
+                                Available now for contract and project-based work
                             </span>
                         </div>
                     </div>
@@ -277,6 +282,7 @@ const Contact = () => {
                             </div>
                         ) : (
                             <form ref={formRef} onSubmit={handleSubmit} className="space-y-5">
+                                <input type="hidden" name="time" />
                                 {[
                                     { id: 'name', label: 'Name', type: 'text', placeholder: 'Your full name' },
                                     { id: 'email', label: 'Email', type: 'email', placeholder: 'your.email@example.com' },

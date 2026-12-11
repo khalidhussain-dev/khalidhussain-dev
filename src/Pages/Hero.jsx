@@ -60,6 +60,14 @@ const Hero = () => {
                     {/* Text Content */}
                     <div className="flex-1 space-y-6 scroll-hero-trigger animate-fade-in">
                         <div className="space-y-3">
+                            <a
+                                href="#services"
+                                className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold animate-slide-in-left stagger-1"
+                                style={{ backgroundColor: 'rgba(46,125,79,0.1)', color: '#2E7D4F', border: '1px solid rgba(46,125,79,0.3)' }}
+                            >
+                                <span className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ backgroundColor: '#2E7D4F' }} />
+                                Available for contract &amp; project-based work
+                            </a>
                             <p
                                 className="text-sm font-semibold uppercase animate-slide-in-left stagger-1"
                                 style={{ color: '#8A7E63', letterSpacing: '0.22em' }}
@@ -82,7 +90,7 @@ const Hero = () => {
                                 className="text-xl md:text-2xl font-semibold animate-slide-in-left stagger-3"
                                 style={{ color: '#4E4635' }}
                             >
-                                Full Stack Developer & AI Integration Specialist
+                                AI Engineer, AI Automation Expert &amp; Full Stack Developer
                             </h2>
                         </div>
 
@@ -96,8 +104,9 @@ const Hero = () => {
                             className="text-base max-w-xl leading-relaxed animate-blur-in stagger-4"
                             style={{ color: '#4E4635', animationDelay: '0.3s' }}
                         >
-                            Building scalable SaaS platforms, AI-powered voice agents, and modern web experiences —
-                            from enterprise multi-tenant systems to cross-platform mobile apps, shipped to real users.
+                            I build AI that does real work for businesses. My core is machine learning and deep
+                            learning, and I put it to use through LLM agents, voice assistants and automations in n8n,
+                            Make.com, LangGraph and Claude Code, inside full stack products built with React, Next.js and NestJS.
                         </p>
 
                         {/* CTA Buttons */}
@@ -155,7 +164,7 @@ const Hero = () => {
                                     e.currentTarget.style.backgroundColor = 'transparent';
                                 }}
                             >
-                                Get In Touch
+                                Hire Me
                             </a>
                         </div>
 
@@ -212,7 +221,8 @@ const Hero = () => {
                             />
                             <img
                                 src={Khalid}
-                                alt="Khalid Hussain"
+                                alt="Khalid Hussain, AI Engineer and Full Stack Developer"
+                                fetchPriority="high"
                                 className="w-64 h-64 md:w-80 md:h-80 rounded-full object-contain relative z-10 group-hover:scale-105 transition-all duration-500"
                                 style={{
                                     border: '4px solid #A8781B',
@@ -228,7 +238,7 @@ const Hero = () => {
                                     className="w-1.5 h-1.5 rounded-full animate-pulse"
                                     style={{ backgroundColor: '#86efac' }}
                                 />
-                                Available
+                                Open to hire
                             </div>
                         </div>
                     </div>
